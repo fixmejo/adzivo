@@ -287,7 +287,9 @@ Need something built around your agency? Contact us and request the features you
 
 ---
 
-<img width="2969" height="857" alt="Picsart_26-12-08_17-36-12-546" src="https://github.com/user-attachments/assets/c9fecd75-7754-4457-8c35-b4e1f54dece1" />
+<img width="2225" height="1080" alt="1000331882" src="https://github.com/user-attachments/assets/f22b19c5-6847-41be-a774-b19b8972c18e" />
+
+
 
 
 **Adzivo** · Powered by **Softwo, A Fixmejo Company**
