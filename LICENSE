@@ -1,0 +1,58 @@
+ADZIVO PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Softwo, A Fixmejo Company. All rights reserved.
+Contact: fixmejo@gmail.com
+
+1. OWNERSHIP
+   Adzivo (the "Software"), including its source code, design, logo, icons,
+   documentation and screenshots, is the property of Softwo, A Fixmejo Company
+   ("Licensor"). No ownership rights are transferred to you.
+
+2. GRANT OF USE
+   Subject to this license and any written agreement with Licensor, you are
+   granted a non-exclusive, non-transferable, revocable right to install and
+   use the Software for your own internal business operations.
+
+3. RESTRICTIONS
+   Without prior written permission from Licensor, you may not:
+   a) copy, modify, translate or create derivative works of the Software;
+   b) sell, resell, sublicense, rent, lease, distribute or publish the
+      Software or any part of it;
+   c) remove or alter the "Powered by Softwo, A Fixmejo Company" notices,
+      logos or copyright statements;
+   d) use the Adzivo name, logo or icons to identify other products;
+   e) reverse engineer or attempt to extract source code from any compiled
+      version, except where the law expressly permits it.
+
+4. CUSTOM FEATURES
+   New or personalised features may be requested and purchased through
+   Licensor's support team at fixmejo@gmail.com. Custom work is covered by a
+   separate written agreement.
+
+5. YOUR DATA AND CREDENTIALS
+   The Software stores business data and API credentials on your own
+   computer. You are responsible for your data, backups, access control and
+   for complying with the terms of third-party platforms you connect
+   (including Meta, Google, OpenAI, Anthropic and email providers).
+
+6. THIRD-PARTY COMPONENTS
+   The Software includes open-source components (for example Electron, React,
+   FastAPI, SQLAlchemy, Tailwind CSS, Recharts), each governed by its own
+   license. This license does not change those licenses.
+
+7. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR SHALL NOT BE LIABLE FOR
+   ANY INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF DATA,
+   PROFITS OR ADVERTISING SPEND, ARISING FROM THE USE OF THE SOFTWARE.
+
+9. TERMINATION
+   This license ends automatically if you breach it. On termination you must
+   stop using the Software and delete all copies.
+
+10. CONTACT
+    Softwo, A Fixmejo Company - fixmejo@gmail.com
